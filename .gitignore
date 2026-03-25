@@ -1,0 +1,8 @@
+
+*.pem
+*.zip
+postgres_data/
+terraform.tfstate*
+.terraform/
+node_modules/
+docker-compose.yml

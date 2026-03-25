@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+
+# ライブラリ
+node_modules/
+
+# ビルド成果物（distフォルダは公開用なのでソース管理には不要）
+dist/
+
+# 秘密情報（もしあれば）
+.env
+.env.local
+
+# エラーログ
+npm-debug.log*
+
+# エディタの設定
+.vscode/

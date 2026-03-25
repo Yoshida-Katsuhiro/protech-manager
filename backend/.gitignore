@@ -1,0 +1,14 @@
+# 秘密情報（最重要！）
+.env
+
+# 巨大なライブラリ群（npm installで再現できるので不要）
+node_modules/
+
+# ログファイル
+npm-debug.log*
+pm2.log
+error.log
+
+# OS固有のゴミファイル
+.DS_Store
+Thumbs.db
